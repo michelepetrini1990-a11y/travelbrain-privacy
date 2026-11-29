@@ -26,7 +26,7 @@
 <!-- ========================= ITALIANO ========================= -->
 <section id="it" lang="it">
 <h1>TravelBrain – Informativa sulla privacy</h1>
-<p class="updated">Ultimo aggiornamento: 16 novembre 2026</p>
+<p class="updated">Ultimo aggiornamento: 29 novembre 2026</p>
 
 <h2>1. Chi sono</h2>
 <p>Il titolare del trattamento è Michele Petrini, Italia. Per qualsiasi domanda sulla privacy:
@@ -38,14 +38,14 @@
   <li>Non contiene pubblicità, strumenti di analisi dell'uso né sistemi di tracciamento. Se l'app va in errore, può inviare un rapporto tecnico sull'errore a un servizio di segnalazione (sezione 4), senza dati del tuo viaggio.</li>
   <li>I viaggi che inserisci restano sul tuo dispositivo: non li ricevo né li conservo io.</li>
   <li>L'app non accede alla tua posizione, ai contatti, alle foto o al microfono.</li>
-  <li>Luoghi d'interesse, mappa, ricerca delle città e clima sono inclusi nell'app e funzionano senza collegarsi a servizi esterni. L'app contatta tre servizi di terzi (sezione 4). La versione web è inoltre ospitata su Firebase Hosting (sezione 4).</li>
+  <li>Luoghi d'interesse, mappa, ricerca delle città e clima sono inclusi nell'app e funzionano senza collegarsi a servizi esterni. L'app contatta tre servizi di terzi (sezione 4). La versione web è inoltre ospitata su Firebase Hosting e carica alcune risorse dalla rete di distribuzione di Google, gstatic.com (sezione 4).</li>
 </ul>
 
 <h2>3. Dati salvati sul tuo dispositivo</h2>
 <p>Quando prepari un viaggio, l'app salva sul dispositivo: destinazione, città di partenza, nazionalità, date,
 numero di adulti e di bambini, fascia d'età, budget, livello di comfort e interessi. Salva inoltre i viaggi che scegli di
-conservare, una memoria temporanea dei tassi di cambio già scaricati, l'elenco delle mete
-già proposte da «Sorprendimi» e la lingua (italiano o inglese) che scegli con il pulsante IT | EN.</p>
+conservare, l'elenco delle mete già proposte da «Sorprendimi» e la lingua (italiano o inglese) che scegli con il pulsante IT | EN.
+I tassi di cambio già scaricati restano soltanto nella memoria dell'app mentre è aperta: non vengono scritti sul dispositivo.</p>
 <p>Questi dati non vengono inviati a me. Puoi cancellarli in qualsiasi momento eliminando i dati dell'app dalle impostazioni
 del dispositivo oppure disinstallando l'app. La nazionalità serve solo a mostrare i requisiti di ingresso e non viene inviata a nessun servizio.</p>
 
@@ -61,8 +61,7 @@ tecniche della richiesta. Questi servizi sono titolari autonomi del trattamento 
 <h3>Segnalazione degli errori (Sentry)</h3>
 <p>Se l'app incontra un errore imprevisto, può inviare un rapporto tecnico a Sentry (Functional Software, Inc.), un servizio di
 monitoraggio degli errori che agisce per mio conto come responsabile del trattamento. I dati sono conservati nell'Unione europea (Germania).</p>
-<p>Il rapporto contiene: il tipo e il testo tecnico dell'errore, il punto del programma in cui è avvenuto, l'orario, la versione dell'app
-e il tipo di browser e di sistema operativo. Non contiene il tuo nome, la tua email, la destinazione, le date, il budget o altri dati del
+<p>Il rapporto contiene: il tipo e il testo tecnico dell'errore, il punto del programma in cui è avvenuto, l'orario, la versione dell'app, l'indirizzo della pagina (nella versione web) e il tipo di browser e di sistema operativo. Non contiene il tuo nome, la tua email, la destinazione, le date, il budget o altri dati del
 viaggio, né le azioni che hai fatto prima dell'errore, né schermate o registrazioni della sessione.
 In rari casi il testo tecnico dell'errore potrebbe contenere frammenti di ciò che l'app stava elaborando.</p>
 <p>Per contattare il servizio il tuo dispositivo gli comunica necessariamente l'indirizzo IP; il servizio è configurato per non conservarlo.
@@ -73,9 +72,15 @@ L'invio dei rapporti avviene solo quando c'è un errore e solo nella versione pu
 <p>Se usi TravelBrain dal browser, l'app ti viene consegnata da Firebase Hosting, un servizio di Google. Per farlo il servizio riceve
 necessariamente l'indirizzo IP del tuo dispositivo e i dati tecnici della richiesta (per esempio l'indirizzo richiesto, l'orario, il tipo di
 browser) e può conservarli nei propri registri tecnici. Non riceve i viaggi che inserisci, che restano sul tuo dispositivo. Google li tratta per mio conto, come responsabile del trattamento, secondo i propri termini sul trattamento dei dati di Firebase, che includono Firebase Hosting. Google può trattare i dati in qualsiasi Paese in cui ha sedi; per i trasferimenti fuori dall'Europa si basa sul Data Privacy Framework UE-USA (di cui è certificata) o, in alternativa, sulle clausole contrattuali standard. La durata della conservazione nei registri è stabilita da Google. Le versioni installate come app, se pubblicate sugli store, non passano da questo servizio.</p>
+<p>Nella versione web, all'apertura dell'app il browser scarica inoltre da <code>www.gstatic.com</code> il motore grafico dell'app (CanvasKit) e da <code>fonts.gstatic.com</code> i caratteri di testo: sono servizi di distribuzione di Google, che riceve necessariamente l'indirizzo IP del tuo dispositivo e i dati tecnici della richiesta, anche quando non fai nulla; non riceve i viaggi che inserisci. Le versioni installate come app non li usano.</p>
 <p>I dati geografici dell'app provengono da fonti aperte (OpenStreetMap, Natural Earth, GeoNames, NASA POWER, Wikipedia, Wikivoyage e Wikidata), elencate con le licenze nella schermata «Crediti e licenze». Sono scaricati in anticipo e inclusi nell'app: non vengono richiesti ai loro server durante l'uso.</p>
 <p>I collegamenti a siti esterni (per esempio i siti governativi per i visti) si aprono nel browser:
-da quel momento valgono le informative di quei siti.</p>
+da quel momento valgono le informative di quei siti. L'app non si collega a questi siti da sola: lo fa il browser, solo se tocchi il collegamento. Tre casi meritano di essere indicati:</p>
+<ul>
+  <li><strong>OpenStreetMap (<code>openstreetmap.org</code>):</strong> toccando un luogo nel report del viaggio si apre la mappa, e nell'indirizzo l'app inserisce le coordinate di quel luogo (non la tua posizione). Nella schermata «Crediti e licenze» altri collegamenti aprono la pagina del copyright della mappa;</li>
+  <li><strong>GitHub Pages (<code>github.io</code>):</strong> il collegamento a questa informativa, nella schermata «Crediti e licenze», apre una pagina ospitata su GitHub Pages (GitHub, società del gruppo Microsoft), che riceve l'indirizzo IP del tuo dispositivo e i dati tecnici della richiesta;</li>
+  <li><strong>Fonti e licenze:</strong> nella stessa schermata i collegamenti alle fonti dei dati e alle licenze (per esempio <code>github.com</code>, <code>creativecommons.org</code>) si aprono nel browser solo se li tocchi.</li>
+</ul>
 
 <h3>Collegamenti di prenotazione e commerciali</h3>
 <p>L'app contiene pulsanti che aprono nel browser i siti di Booking.com, DiscoverCars, GetYourGuide, Omio, Airalo e G Adventures,
@@ -105,10 +110,12 @@ statunitense e può trattarli anche negli Stati Uniti; i trasferimenti avvengono
 delle clausole contrattuali standard della Commissione europea.</p>
 
 <h2>7. I tuoi diritti</h2>
-<p>Hai diritto di accesso, rettifica, cancellazione, limitazione e opposizione al trattamento, e di proporre reclamo al
+<p>Hai diritto di accesso, rettifica, cancellazione, limitazione e opposizione al trattamento, alla portabilità dei dati
+(dove si applica) e di proporre reclamo al
 Garante per la protezione dei dati personali (<a href="https://www.garanteprivacy.it">garanteprivacy.it</a>). Poiché non ricevo né conservo i dati
-dei viaggi, per quelli puoi esercitare i diritti direttamente sul tuo dispositivo; per i dati in possesso dei fornitori, rivolgiti a loro.
+dei viaggi, non ho copie da fornirti o da trasmettere a un altro titolare: per quelli puoi esercitare i diritti, compresa la portabilità, direttamente sul tuo dispositivo; per i dati in possesso dei fornitori, rivolgiti a loro.
 Per ogni richiesta scrivi all'indirizzo della sezione 1.</p>
+<p>Rispondo entro un mese dalla richiesta. Se la richiesta è complessa o ne arrivano molte, il termine può essere prorogato di altri due mesi: in tal caso ti avviso entro il primo mese, indicando il motivo (art. 12, par. 3, GDPR). Se non posso dare seguito alla richiesta, ti spiego perché e come proporre reclamo.</p>
 
 <h2>8. Minori</h2>
 <p>L'app non è rivolta ai minori e non raccoglie consapevolmente dati su di loro. Il campo «bambini» è solo un numero, usato per le stime.</p>
@@ -125,7 +132,7 @@ Per ogni richiesta scrivi all'indirizzo della sezione 1.</p>
 <!-- ========================= ENGLISH ========================= -->
 <section id="en" lang="en">
 <h1>TravelBrain – Privacy Policy</h1>
-<p class="updated">Last updated: 16 November 2026</p>
+<p class="updated">Last updated: 29 November 2026</p>
 
 <h2>1. Who I am</h2>
 <p>The data controller is Michele Petrini, Italy. For any privacy question:
@@ -137,13 +144,14 @@ Per ogni richiesta scrivi all'indirizzo della sezione 1.</p>
   <li>It contains no advertising, no usage analytics and no tracking. If the app runs into an error, it may send a technical error report to an error-reporting service (section 4), without any of your trip data.</li>
   <li>The trips you enter stay on your device: I do not receive or store them.</li>
   <li>The app does not access your location, contacts, photos or microphone.</li>
-  <li>Places of interest, the map, city search and climate are included in the app and work without contacting external services. The app contacts three third-party services (section 4). The web version is also hosted on Firebase Hosting (section 4).</li>
+  <li>Places of interest, the map, city search and climate are included in the app and work without contacting external services. The app contacts three third-party services (section 4). The web version is also hosted on Firebase Hosting and loads some resources from Google's content delivery network, gstatic.com (section 4).</li>
 </ul>
 
 <h2>3. Data stored on your device</h2>
 <p>When you plan a trip, the app stores on the device: destination, departure city, nationality, dates, number of adults and
-children, age range, budget, comfort level and interests. It also stores the trips you choose to save, a temporary cache of exchange
-rates already downloaded, the list of destinations already suggested by “Surprise me” and the language (Italian or English) you pick with the IT | EN button.</p>
+children, age range, budget, comfort level and interests. It also stores the trips you choose to save, the list of destinations
+already suggested by “Surprise me” and the language (Italian or English) you pick with the IT | EN button.
+Exchange rates already downloaded are kept only in the app's memory while it is open: they are not written to the device.</p>
 <p>This data is not sent to me. You can delete it at any time by clearing the app's data in your device settings or by uninstalling the
 app. Nationality is used only to show entry requirements and is not sent to any service.</p>
 
@@ -159,8 +167,7 @@ request. These services are independent controllers and apply their own privacy 
 <h3>Error reporting (Sentry)</h3>
 <p>If the app runs into an unexpected error, it may send a technical report to Sentry (Functional Software, Inc.), an error-monitoring
 service that acts on my behalf as a data processor. The data is stored in the European Union (Germany).</p>
-<p>The report contains: the type and technical text of the error, the place in the program where it happened, the time, the app version, and
-the type of browser and operating system. It does not contain your name, your email, the destination, dates, budget or any other trip data,
+<p>The report contains: the type and technical text of the error, the place in the program where it happened, the time, the app version, the address of the page (in the web version), and the type of browser and operating system. It does not contain your name, your email, the destination, dates, budget or any other trip data,
 nor the actions you took before the error, nor screenshots or session recordings. In rare cases the technical text of the error could contain fragments of what the app was processing.</p>
 <p>To reach the service your device necessarily shares its IP address with it; the service is configured not to store it. Reports are sent
 only when an error occurs and only in the published version of the app.</p>
@@ -171,9 +178,15 @@ only when an error occurs and only in the published version of the app.</p>
 receives your device's IP address and the technical details of the request (for example the address requested, the time, the type of browser)
 and may keep them in its own technical logs. It does not receive the trips you enter, which stay on your device. Google processes this data on my behalf, as a data processor, under its Firebase data processing terms, which include Firebase Hosting. Google may process data in any country where it has facilities; for transfers outside Europe it relies on the EU-US Data Privacy Framework (under which it is certified) or, failing that, the standard contractual clauses. How long these logs are kept is set by Google. Versions
 installed as an app, if published in the stores, do not go through this service.</p>
+<p>In the web version, when the app opens your browser also downloads the app's graphics engine (CanvasKit) from <code>www.gstatic.com</code> and the text fonts from <code>fonts.gstatic.com</code>: these are Google content delivery services, which necessarily receive your device's IP address and the technical details of the request, even when you do nothing; they do not receive the trips you enter. Versions installed as an app do not use them.</p>
 <p>The app's geographic data comes from open sources (OpenStreetMap, Natural Earth, GeoNames, NASA POWER, Wikipedia, Wikivoyage and Wikidata), listed with their licences in the “Credits and licences” screen. They were downloaded in advance and are included in the app: they are not requested from those servers while you use it.</p>
 <p>Links to external sites (for example government sites for visas) open in your browser: from that point the
-privacy policies of those sites apply.</p>
+privacy policies of those sites apply. The app does not connect to these sites itself: your browser does, only if you tap the link. Three cases are worth naming:</p>
+<ul>
+  <li><strong>OpenStreetMap (<code>openstreetmap.org</code>):</strong> tapping a place in the trip report opens the map, and the app puts that place's coordinates in the address (not your location). In the “Credits and licences” screen other links open the map's copyright page;</li>
+  <li><strong>GitHub Pages (<code>github.io</code>):</strong> the link to this policy, in the “Credits and licences” screen, opens a page hosted on GitHub Pages (GitHub, a Microsoft group company), which receives your device's IP address and the technical details of the request;</li>
+  <li><strong>Sources and licences:</strong> in the same screen the links to data sources and licences (for example <code>github.com</code>, <code>creativecommons.org</code>) open in your browser only if you tap them.</li>
+</ul>
 
 <h3>Booking and commercial links</h3>
 <p>The app has buttons that open the websites of Booking.com, DiscoverCars, GetYourGuide, Omio, Airalo and G Adventures,
@@ -201,10 +214,12 @@ process them in the United States; transfers take place under the EU-US Data Pri
 contractual clauses.</p>
 
 <h2>7. Your rights</h2>
-<p>You have the right of access, rectification, erasure, restriction and objection, and the right to lodge a complaint with the
-Italian data protection authority (<a href="https://www.garanteprivacy.it">garanteprivacy.it</a>) or your local authority. Since I do not receive or store trip data, you can
-exercise your rights over it directly on your device; for data held by the providers, please contact them. For any request,
+<p>You have the right of access, rectification, erasure, restriction and objection, the right to data portability
+(where it applies), and the right to lodge a complaint with the
+Italian data protection authority (<a href="https://www.garanteprivacy.it">garanteprivacy.it</a>) or your local authority. Since I do not receive or store trip data, I have no copies to give you or to transmit to another controller: you can
+exercise your rights over it, portability included, directly on your device; for data held by the providers, please contact them. For any request,
 write to the address in section 1.</p>
+<p>I reply within one month of the request. If the request is complex or there are many, that period can be extended by two further months: in that case I will tell you within the first month and give the reason (Art. 12(3) GDPR). If I cannot act on a request, I will explain why and how to lodge a complaint.</p>
 
 <h2>8. Children</h2>
 <p>The app is not directed at children and does not knowingly collect data about them. The “children” field is only a number used for estimates.</p>
